@@ -1,0 +1,9 @@
+{
+  "domain": "lonhand",
+  "name": "LonHand (carte relais USR-IOT)",
+  "version": "0.1.0",
+  "codeowners": [],
+  "documentation": "https://www.home-assistant.io/integrations/cover/",
+  "iot_class": "assumed_state",
+  "requirements": []
+}
