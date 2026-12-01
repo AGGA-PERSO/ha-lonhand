@@ -1,14 +1,14 @@
 # À ajouter dans configuration.yaml
 cover:
   - platform: lonhand
-    host: 192.168.1.84
+    host: 192.168.1.X
     password: admin
     covers:
-      - { name: Volet cuisine,       close_relay: 1,  open_relay: 2,  travel_time: 20 }
-      - { name: Volet salle de bain, close_relay: 3,  open_relay: 4,  travel_time: 20 }
-      - { name: Volet salle à manger, close_relay: 5, open_relay: 6,  travel_time: 20 }
-      - { name: Volet chambre 1,     close_relay: 7,  open_relay: 8,  travel_time: 20 }
-      - { name: Volet bureau,        close_relay: 9,  open_relay: 10, travel_time: 20 }
-      - { name: Volet chambre 2,     open_relay: 11,  close_relay: 12, travel_time: 20 }
-      - { name: Volet salon jardin,  open_relay: 13,  close_relay: 14, travel_time: 20 }
-      - { name: Volet salon route,   close_relay: 15, open_relay: 16, travel_time: 20 }
+      - { name: shutter 1,       close_relay: 1,  open_relay: 2,  travel_time: 20 }
+      - { name: shutter 2, close_relay: 3,  open_relay: 4,  travel_time: 20 }
+      - { name: shutter 3, close_relay: 5, open_relay: 6,  travel_time: 20 }
+      - { name: shutter 4,     close_relay: 7,  open_relay: 8,  travel_time: 20 }
+      - { name: shutter 5,        close_relay: 9,  open_relay: 10, travel_time: 20 }
+      - { name: shutter 6,     open_relay: 11,  close_relay: 12, travel_time: 20 }
+      - { name: shutter 7,  open_relay: 13,  close_relay: 14, travel_time: 20 }
+      - { name: shutter 8,   close_relay: 15, open_relay: 16, travel_time: 20 }
